@@ -6,3 +6,5 @@ Finished Map
 
 # Local Map Generation
 !https://f.cloud.github.com/assets/1496891/1872372/3e7dae2e-78a5-11e3-82d5-0478c40cffb8.PNG!
+
+!https://f.cloud.github.com/assets/1496891/1882598/45a687d8-7978-11e3-8294-fc50ed364f6d.png!
