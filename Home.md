@@ -5,7 +5,7 @@ The main concept here is that, contrary to other RPGs in which the player charac
 
 For instance, if a bandit leader takes up home in a town's mine, he has done so for a reason. The town mayor might offer the job to the Player character, or any number of NPCs. If the player character takes the job, there is no guarantee that the bandit will not be killed by someone else in the meanwhile, or die of sickness, or leave of his own volition. And if nobody takes up the mantle, the town's economy could suffer for it.
 
-[For more information, see the vision document here.](https://github.com/Haedrian/Divine-Right.wiki.git)
+[For more information, see the vision document here.](https://github.com/Haedrian/Divine-Right/wiki/Vision-Document)
 
 # Interested ?
 
