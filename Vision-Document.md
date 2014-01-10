@@ -35,7 +35,9 @@ These features represent plans for the game. This list is not finalised. Items i
 * Unintelligent alpha-creatures will be treated as VIPs (with a more limited decision ability) with their pack treated as dumb followers
 *  (Future) Creature movement will be tracked and can attack other groups, or disrupt trade, or be treated as resources depending on the animal in question.
 * (Even More Future) Undead will be present, with VIPs potentially turning into special kinds of undead depending on actions taken during a lifetime. (For instance a very greedy VIP might be punished by a deity)
+
 ## The Player Character
+
 * The player controls a single character
 * This character will have a number of skills which are improved over use
 * The character can carry and use items and weapons
@@ -52,7 +54,9 @@ These features represent plans for the game. This list is not finalised. Items i
 * Certain things are also transferred to the children, such as titles
 * (Even More Future) This may depend on the cultures of the holdings. 
 * Anything that a VIP can perform, can be performed by the player
+
 ## Opinions
+
 * Every VIP will have a set of ‘opinions’ - (example: Bravery, Love of Money…)
 * These opinions will determine their personality
 * People with similar opinions will get along better
@@ -62,7 +66,9 @@ These features represent plans for the game. This list is not finalised. Items i
 * (Even More Future) Opinions can change over time depending on success and failure
 * Dumb followers will have their opinions determined as a group
 * It is possible to persuade or ‘persuade’ people to change their opinions
+
 ## Humans and VIPs
+
 * VIPs are characters which are tracked by the game and can take decisions
 * Other characters (‘dumb followers’) are just considered a number with any traits being a randomly determined as needed from group data
 * VIPs can take decisions every ‘turn’ which effects what they’ll do and may affect the world
@@ -80,7 +86,9 @@ These features represent plans for the game. This list is not finalised. Items i
 * (Feasibility?) All humans are considered VIPs and the entire economy and all town decisions are done upon individuals. It is possible to make friends with the lowliest farmer who will remember you and have stories about his life.
 * Characters can become VIPs when the game has determined they are important enough to merit it.
 * The player character can ‘create’ VIPs in this manner 
+
 ## The Mission
+
 * There should be many ways to convert the masses
 1. Building or Paying for the building of temples
 2. Destroying other temples, or having them destroyed
@@ -96,7 +104,9 @@ These features represent plans for the game. This list is not finalised. Items i
 3. Luck increases
 * The amount of followers is described at the end of a character’s life and counts as his ‘score’
 * Going directly against the mission should have serious repercussions
+
 ## Settlements
+
 * Every settlement is composed of a number of ‘districts’. Examples: Housing District, Military District, Foundry District, Market District 
 * From an economy point of view, each district does something to the town’s bottom line 
 * Districts may be improved , this requires resources and skilled population
@@ -114,7 +124,9 @@ These features represent plans for the game. This list is not finalised. Items i
 5. Purchase
 * The town leader can choose which districts to build and which to improve
 * The amount of districts available is determined by the size of the settlement
+
 ## The Economy
+
 * Generally the economy will work using the following pattern:
 * Fixed Resource -> Processed to Raw Material -> Processed to Intermediary Material -> Finished Good
 * Resources are visible on the world map
@@ -136,7 +148,9 @@ These features represent plans for the game. This list is not finalised. Items i
 * The effects of positional goods is clearly visible. Rich people have houses made out of different materials et cetera.
 * The income of a town and the income of its civilians is not necessarily tied. It is possible to have rich civilians but a poor town.
 * (Distant Future) Economy is very realistic, it is possible for a VIP to ruin a city by performing dumping, or cause a shortage to make money later.
+
 ## Parties and Underlings
+
 * VIPs can have followers
 * Movement of people on the map can be tracked (or scouted)
 * VIPs can give orders to their underlings to perform actions on their behalf
