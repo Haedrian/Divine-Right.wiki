@@ -18,6 +18,7 @@ The project is written in C# using XNA for the display. The display is kept simp
 
 - World Generates procedurally [Version 1]
 - Local Map Generation based on a number of maplets [Version 1]
+- - Local Map Generation based on maplets read from xml file [Version 1]
 - The underlying code for moving around and interacting with objects and object classes
 
 [Screenshots](https://github.com/Haedrian/Divine-Right/wiki/Screenshots)
