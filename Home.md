@@ -22,4 +22,5 @@ The project is written in C# using XNA for the display. The display is kept simp
 - The underlying code for moving around and interacting with objects and object classes
 
 [Screenshots](https://github.com/Haedrian/Divine-Right/wiki/Screenshots)
+
 [How to Play](https://github.com/Haedrian/Divine-Right/wiki/Keys)
