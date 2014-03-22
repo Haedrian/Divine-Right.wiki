@@ -20,6 +20,8 @@ The project is written in C# using XNA for the display. The display is kept simp
 - Local Map Generation based on a number of maplets [Version 1]
 - - Local Map Generation based on maplets read from xml file [Version 1]
 - The underlying code for moving around and interacting with objects and object classes
+- Dungeon Generation
+- Enemy Generation including basic combat system and attributes
 
 [Screenshots](https://github.com/Haedrian/Divine-Right/wiki/Screenshots)
 
