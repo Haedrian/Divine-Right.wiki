@@ -22,6 +22,7 @@ The project is written in C# using XNA for the display. The display is kept simp
 - The underlying code for moving around and interacting with objects and object classes
 - Dungeon Generation
 - Enemy Generation including basic combat system and attributes
+- Settlement Generation based on maplets and settlement buildings [Version 2]
 
 [Screenshots](https://github.com/Haedrian/Divine-Right/wiki/Screenshots)
 
