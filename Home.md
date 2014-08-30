@@ -23,6 +23,9 @@ The project is written in C# using XNA for the display. The display is kept simp
 - Dungeon Generation
 - Enemy Generation including basic combat system and attributes
 - Settlement Generation based on maplets and settlement buildings [Version 2]
+- Settlement location based on civilisation spread
+- Ability to wander around the world map and visit places
+- Save/Load game functionality
 
 [Screenshots](https://github.com/Haedrian/Divine-Right/wiki/Screenshots)
 
