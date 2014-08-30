@@ -18,3 +18,6 @@ Finished Map
 
 # Combat
 !https://f.cloud.github.com/assets/1496891/2491320/dcb931ba-b1e6-11e3-91e6-ec6c68eff540.PNG!
+
+#Wandering Around the World Map
+!https://cloud.githubusercontent.com/assets/1496891/4099390/b506c2c0-305a-11e4-9843-e01ff40e3408.PNG!
