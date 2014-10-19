@@ -12,7 +12,7 @@ For instance, if a bandit leader takes up home in a town's mine, he has done so 
 More than anything else, this project needs developers.
 
 # The Technology
-The project is written in C# using XNA for the display. The display is kept simple on purpose (in a roguelike manner) - but its what happens behind which is important.
+The project is written in C# using MonoGamefor the display. The display is kept simple on purpose (in a roguelike manner) - but its what happens behind which is important.
 
 # Done so far (Development branch)
 
@@ -24,8 +24,13 @@ The project is written in C# using XNA for the display. The display is kept simp
 - Enemy Generation including basic combat system and attributes
 - Settlement Generation based on maplets and settlement buildings [Version 2]
 - Settlement location based on civilisation spread
+- Bandit Camp Generation
 - Ability to wander around the world map and visit places
 - Save/Load game functionality
+- Ability to trade with Merchants
+- Inventory
+- Day/Night display cycle
+- Basic Skills
 
 [Screenshots](https://github.com/Haedrian/Divine-Right/wiki/Screenshots)
 
