@@ -16,6 +16,8 @@ The project is written in C# using MonoGamefor the display. The display is kept 
 
 # Done so far (Development branch)
 
+[You might be interested in the Development Diaries...](https://github.com/Haedrian/Divine-Right/wiki/Development-Diaries)
+
 - World Generates procedurally [Version 1]
 - Local Map Generation based on a number of maplets [Version 1]
 - - Local Map Generation based on maplets read from xml file [Version 1]
