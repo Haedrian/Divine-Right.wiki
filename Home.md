@@ -8,8 +8,7 @@ For instance, if a bandit leader takes up home in a town's mine, he has done so 
 [For more information, see the vision document here.](https://github.com/Haedrian/Divine-Right/wiki/Vision-Document)
 
 # Interested ?
-
-More than anything else, this project needs developers.
+If you'd like to help out, get in touch with me. There's a lot of work to be done for a whole variety of different skills.
 
 # The Technology
 The project is written in C# using MonoGamefor the display. The display is kept simple on purpose (in a roguelike manner) - but its what happens behind which is important.
