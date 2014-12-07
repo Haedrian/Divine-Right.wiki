@@ -1,6 +1,9 @@
 Below are Weekly Development Diaries.
 
 # 2014
+##December
+[Week 49](https://github.com/Haedrian/Divine-Right/wiki/Development-Diary-2014---Week-49)
+
 ## November
 [Week 48](https://github.com/Haedrian/Divine-Right/wiki/Diary-Week-2014-Week-48)
 
