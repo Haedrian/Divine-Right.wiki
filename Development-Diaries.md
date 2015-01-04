@@ -1,4 +1,7 @@
 Below are Weekly Development Diaries.
+#2015
+##January
+[Week 1](https://github.com/Haedrian/Divine-Right/wiki/Diary-2015-Week-1)
 
 # 2014
 ##December
