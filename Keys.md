@@ -1,5 +1,6 @@
 # Global Map
 *Left, Right, Up, Down -> Move
+
 *(+) -> Zoom In
 *(-) -> Zoom Out
 *R -> Regional Overlay -> Shows the regions which are used for world generation
