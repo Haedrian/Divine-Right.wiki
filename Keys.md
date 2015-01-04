@@ -8,6 +8,7 @@ N -> Default Overlay -> Default Overlay
 P -> Precipitation Overlay -> Shows areas of high and low rainfall
 E -> Elevation Overlay -> Shows areas of high and low Elevation
 D -> Desirability Overlay -> Shows areas of high and low Desirability. Desirability determines the location of settlements
+O -> Owner Overlay -> Shows the owner of a particular tile
 
 # Local Map
 Left, Right, Up, Down -> Move
